@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية • PayFatora Pro</title>
+    <style>
+        :root {
+            --primary: #0284C7;
+            --primary-dark: #0369A1;
+            --accent: #10B981;
+            --bg: #F8FAFC;
+            --surface: #FFFFFF;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: #E2E8F0;
+            --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.8;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--surface);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: var(--card-shadow);
+            padding: 40px 45px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .logo-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0284C7, #10B981);
+            color: white;
+            font-size: 26px;
+            font-weight: 900;
+            width: 60px;
+            height: 60px;
+            border-radius: 14px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .badge-effective {
+            display: inline-block;
+            background: #ECFDF5;
+            color: #047857;
+            border: 1px solid #A7F3D0;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .lang-btn {
+            background: #F1F5F9;
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 6px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: bold;
+            transition: all 0.2s;
+            margin: 0 4px;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .highlight-box {
+            background: #F0F9FF;
+            border-right: 4px solid var(--primary);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-size: 15px;
+            color: #0369A1;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 19px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        p {
+            font-size: 14.5px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        ul {
+            list-style: none;
+            padding-right: 15px;
+            margin-bottom: 15px;
+        }
+
+        ul li {
+            position: relative;
+            padding-right: 20px;
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        ul li::before {
+            content: "✓";
+            position: absolute;
+            right: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 13.5px;
+        }
+
+        th, td {
+            border: 1px solid var(--border);
+            padding: 10px 14px;
+            text-align: right;
+        }
+
+        th {
+            background-color: #F8FAFC;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .contact-card {
+            background: #F8FAFC;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 16px;
+            margin-top: 15px;
+            display: inline-block;
+            text-align: right;
+        }
+
+        .contact-card a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* English Version Styles */
+        .en-version {
+            display: none;
+            direction: ltr;
+            text-align: left;
+        }
+
+        .en-version ul {
+            padding-left: 15px;
+            padding-right: 0;
+        }
+
+        .en-version ul li {
+            padding-left: 20px;
+            padding-right: 0;
+        }
+
+        .en-version ul li::before {
+            left: 0;
+            right: auto;
+        }
+
+        .en-version .highlight-box {
+            border-left: 4px solid var(--primary);
+            border-right: none;
+        }
+
+        .en-version th, .en-version td {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button class="lang-btn active" onclick="showLang('ar')">العربية (Arabic)</button>
+        <button class="lang-btn" onclick="showLang('en')">English (الإنجليزية)</button>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- ARABIC PRIVACY POLICY                                   -->
+    <!-- ======================================================== -->
+    <div id="content-ar">
+        <header>
+            <div class="logo-badge">💧</div>
+            <h1>سياسة الخصوصية لتطبيق PayFatora Pro</h1>
+            <div class="subtitle">منظومة استخلاص فواتير الماء الصالح للشرب والطباعة الميدانية</div>
+            <div class="badge-effective">تاريخ السريان: 30 نونبر 2026 • الإصدار: 1.0</div>
+        </header>
+
+        <div class="highlight-box">
+            <strong>ملخص الخصوصية البسيط:</strong> تطبيق <strong>PayFatora Pro</strong> هو تطبيق مكتبي محلي مستقل (Offline Application). نحن <strong>لا نجمع، ولا نخزن، ولا نشارك</strong> أي معطيات شخصية أو مالية على أي خوادم خارجية أو سحابية. كافة بيانات الفواتير والمشتركين تبقى حصرياً على جهاز الكمبيوتر الخاص بك.
+        </div>
+
+        <section>
+            <h2>1. مقدمة وهوية التطبيق</h2>
+            <p>
+                تم تطوير منظومة <strong>PayFatora Pro</strong> من قبل المطور <strong>elhafidy</strong> لمساعدة الجمعيات المشرفة على تسيير شبكات الماء الصالح للشرب والموزعين الميدانيين على إدارة واستخلاص الفواتير وطباعة الوصولات. نحن ندرك الأهمية البالغة لحماية المعطيات ذات الطابع الشخصي والبيانات المالية للمشتركين والمستفيدين، ونتعهد بالحفاظ على سرية هذه البيانات امتثالاً للقوانين المعمول بها.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. طبيعة البيانات المعالجة</h2>
+            <p>
+                يقوم التطبيق بمعالجة البيانات الضرورية فقط لأداء المهام المحاسبية الميدانية وإصدار الوصولات، وتشمل:
+            </p>
+            <ul>
+                <li><strong>بيانات المشتركين والعدادات:</strong> أرقام العدادات، الأسماء الكاملة للمشتركين، أسماء الدواوير/القرى.</li>
+                <li><strong>بيانات الاستهلاك والفواتير:</strong> القراءات السابقة والحالية للعدادات، الحجم المستهلك (م³)، الواجبات المالية الحالية، الديون والمتأخرات السابقة.</li>
+                <li><strong>بيانات التحصيل والموازنة:</strong> حالة الاستخلاص (مؤدى / غير مؤدى / متأخرات)، تواريخ ووقت الدفع الفعلي.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. مبدأ المعالجة والتخزين المحلي 100% (Local Storage Only)</h2>
+            <p>
+                تتميز منظومة <strong>PayFatora Pro</strong> بالعمل دون الحاجة إلى شبكة الإنترنت:
+            </p>
+            <ul>
+                <li><strong>تخزين محلي بالكامل:</strong> جميع البيانات المحاسبية للمشتركين مخزنة داخل ملفات إكسيل (Excel .xlsx) يختارها المستخدم ويحفظها محلياً على وسائط التخزين الخاصة به.</li>
+                <li><strong>غياب الخوادم السحابية:</strong> التطبيق لا يتصل بأي خوادم خارجية (No Cloud Backends)، ولا يرسل أي تقارير أو بيانات مالية عبر الإنترنت.</li>
+                <li><strong>النسخ الاحتياطي التلقائي:</strong> ينشئ التطبيق نسخاً احتياطية تلقائية بصيغة (.bak) في مجلد محلي على جهازك قبل أي تعديل ذري، لحماية البيانات من التلف العرضي.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. عدم جمع البيانات التتبعية أو الإحصائية (Zero Telemetry)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>نوع البيانات</th>
+                        <th>هل يتم جمعها؟</th>
+                        <th>التفاصيل والتوضيح</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>المعطيات الشخصية للمشتركين</td>
+                        <td>❌ لا</td>
+                        <td>تبقى محفوظة محلياً في ملف الإكسيل ولا يمكن لأي جهة خارجية الوصول إليها.</td>
+                    </tr>
+                    <tr>
+                        <td>البيانات المالية وموازنة الصندوق</td>
+                        <td>❌ لا</td>
+                        <td>تتم كافة العمليات الحسابية داخل معالج الجهاز بدون أي مشاركة.</td>
+                    </tr>
+                    <tr>
+                        <td>ملفات تعريف الارتباط (Cookies) والتعقب</td>
+                        <td>❌ لا</td>
+                        <td>التطبيق خالٍ تماماً من أي ملفات كوكيز، إعلانات، أو حزم تتبع خارجية.</td>
+                    </tr>
+                    <tr>
+                        <td>سجلات الاستخدام ومقاييس الأداء (Telemetry)</td>
+                        <td>❌ لا</td>
+                        <td>لا يتم إرسال أي تقارير تشخيصية أو استخدام للمطور أو لأي طرف ثالث.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>5. الأذونات والصلاحيات المطلوبة في ويندوز (Permissions)</h2>
+            <p>
+                تمت حزمة التطبيق وفق معيار حزم مايكروسوفت الحديثة <strong>MSIX (Full Trust)</strong>، وتقتصر الصلاحيات المستخدمة على:
+            </p>
+            <ul>
+                <li><strong>الوصول إلى نظام الملفات المحلي:</strong> لقراءة وكتابة ملفات إكسيل الفواتير المحددة من قبل المستخدم فقط، وحفظ ملفات النسخ الاحتياطي.</li>
+                <li><strong>الوصول إلى الطابعات:</strong> لإرسال وصولات الأداء وتقارير الموازنة اليومية إلى الطابعات المتصلة (الطابعات الحرارية وطابعات A4/A6).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. أمان البيانات وحمايتها</h2>
+            <p>
+                يوفر التطبيق آليات مدمجة لتعزيز الأمان والخصوصية:
+            </p>
+            <ul>
+                <li><strong>حماية إغلاق التطبيق برقم سري:</strong> لمنع إغلاق الشاشة أو التلاعب غير المصرح به أثناء التحصيل الميداني.</li>
+                <li><strong>تشفير كلمة السر:</strong> تخزين تجزئة مشفرة لكلمة السر (PBKDF2/SHA256) بدون تخزين النص الأصلي.</li>
+                <li><strong>الامتثال للقوانين المعمول بها:</strong> يراعي التطبيق متطلبات القانون المغربي رقم 09-08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7. حقوق المستخدم والتحكم في البيانات</h2>
+            <p>
+                بما أن جميع البيانات مخزنة محلياً في ملفات إكسيل على جهازك، فإنك تتمتع بالتحكم الكامل والمطلق بها:
+            </p>
+            <ul>
+                <li>يمكنك تعديل، أو حذف، أو نقل ملفات الإكسيل في أي وقت بكل حرية.</li>
+                <li>عند إلغاء تثبيت التطبيق، تظل ملفات الفواتير والوصولات والإكسيل محفوظة في مجلداتها الأصلية ولا تُحذف.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>8. التواصل والاستفسارات</h2>
+            <p>
+                إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية هذه أو حول استخدام منظومة PayFatora Pro، يسعدنا التواصل معك عبر:
+            </p>
+            <div class="contact-card">
+                <strong>المطور / الناشر:</strong> elhafidy<br>
+                <strong>المنتج:</strong> PayFatora Pro<br>
+                <strong>البريد الإلكتروني للدعم الفني:</strong> <a href="mailto:support@payfatora.local">contact.elhafidy@gmail.com</a><br>
+                <strong>الموقع / مستودع المشروع:</strong> <a href="https://github.com/elhafidy/PayFatoraPro" target="_blank">github.com/elhafidy/PayFatoraPro</a>
+            </div>
+        </section>
+
+        <footer>
+            جميع الحقوق محفوظة &copy; 2026 • PayFatora Pro • تم إعداد هذه السياسة لتتوافق مع معايير متجر Microsoft Store وقوانين حماية المعطيات الشخصية.
+        </footer>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- ENGLISH PRIVACY POLICY                                  -->
+    <!-- ======================================================== -->
+    <div id="content-en" class="en-version">
+        <header>
+            <div class="logo-badge">💧</div>
+            <h1>Privacy Policy for PayFatora Pro</h1>
+            <div class="subtitle">Field Water Billing, Collection & Receipt Printing Solution</div>
+            <div class="badge-effective">Effective Date: November 30, 2026 • Version: 1.0</div>
+        </header>
+
+        <div class="highlight-box">
+            <strong>Summary:</strong> <strong>PayFatora Pro</strong> is a 100% offline desktop application. We <strong>do not collect, store, or share</strong> any personal, financial, or telemetry data on any external or cloud servers. All billing and customer data remain strictly on your local device.
+        </div>
+
+        <section>
+            <h2>1. Introduction & Overview</h2>
+            <p>
+                <strong>PayFatora Pro</strong> is developed by <strong>elhafidy</strong> to assist potable water distribution associations and field collectors in managing billing, collecting dues, and printing receipts. We respect your privacy and are committed to protecting all personal and financial data.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Data Handled by the Application</h2>
+            <p>
+                The application processes only the data necessary for water meter billing and accounting tasks:
+            </p>
+            <ul>
+                <li><strong>Subscriber Information:</strong> Meter numbers, customer names, village/district names.</li>
+                <li><strong>Consumption & Financial Records:</strong> Previous and current meter readings, water volume consumed (m³), period due amounts, and previous arrears.</li>
+                <li><strong>Payment Tracking:</strong> Payment status (Paid / Unpaid / Arrears), payment dates and timestamps.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. 100% Local Storage Principle</h2>
+            <p>
+                PayFatora Pro operates completely offline without internet connectivity:
+            </p>
+            <ul>
+                <li><strong>Local Files:</strong> All records are read from and written to user-selected Microsoft Excel (.xlsx) workbooks stored locally on your device.</li>
+                <li><strong>No Cloud Services:</strong> There are no cloud APIs, analytics endpoints, or remote databases involved.</li>
+                <li><strong>Automatic Backups:</strong> The application automatically generates instant local (.bak) backups before any batch save operation.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Zero Telemetry & Tracking Policy</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data Category</th>
+                        <th>Collected?</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Customer Personal Data</td>
+                        <td>❌ No</td>
+                        <td>Stored strictly in your local Excel spreadsheets.</td>
+                    </tr>
+                    <tr>
+                        <td>Financial & Cashier Data</td>
+                        <td>❌ No</td>
+                        <td>All calculations are performed on your local CPU.</td>
+                    </tr>
+                    <tr>
+                        <td>Cookies & Trackers</td>
+                        <td>❌ No</td>
+                        <td>Zero cookies, third-party analytics, or advertising SDKs.</td>
+                    </tr>
+                    <tr>
+                        <td>Telemetry & Diagnostics</td>
+                        <td>❌ No</td>
+                        <td>No usage metrics or telemetry transmitted anywhere.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>5. Application Permissions</h2>
+            <p>
+                Packaged as a modern Windows MSIX Desktop Bridge application, PayFatora Pro requests:
+            </p>
+            <ul>
+                <li><strong>Local File System Access:</strong> Required solely to open, modify, and save the Excel workbooks selected by the user.</li>
+                <li><strong>Printer Access:</strong> Required to send receipts and financial reports to connected thermal or office printers.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. User Control & Data Retention</h2>
+            <p>
+                Because all data is stored locally in standard Excel files, you retain complete ownership. You may backup, transfer, modify, or delete your files at any time. Uninstalling the application will not delete your spreadsheet data files.
+            </p>
+        </section>
+
+        <section>
+            <h2>7. Contact & Support</h2>
+            <p>
+                If you have questions regarding this Privacy Policy or PayFatora Pro, please contact:
+            </p>
+            <div class="contact-card">
+                <strong>Developer / Publisher:</strong> elhafidy<br>
+                <strong>Application:</strong> PayFatora Pro<br>
+                <strong>Support Email:</strong> <a href="mailto:contact.elhafidy@gmail.com">contact.elhafidy@gmail.com</a><br>
+                <strong>Project Repository:</strong> <a href="https://github.com/elhafidy/PayFatoraPro" target="_blank">github.com/elhafidy/PayFatoraPro</a>
+            </div>
+        </section>
+
+        <footer>
+            Copyright &copy; 2026 • PayFatora Pro • Built for Microsoft Store compliance and privacy regulations.
+        </footer>
+    </div>
+</div>
+
+<script>
+    function showLang(lang) {
+        const ar = document.getElementById('content-ar');
+        const en = document.getElementById('content-en');
+        const btns = document.querySelectorAll('.lang-btn');
+
+        if (lang === 'ar') {
+            ar.style.display = 'block';
+            en.style.display = 'none';
+            document.documentElement.dir = 'rtl';
+            document.documentElement.lang = 'ar';
+            btns[0].classList.add('active');
+            btns[1].classList.remove('active');
+        } else {
+            ar.style.display = 'none';
+            en.style.display = 'block';
+            document.documentElement.dir = 'ltr';
+            document.documentElement.lang = 'en';
+            btns[0].classList.remove('active');
+            btns[1].classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>
