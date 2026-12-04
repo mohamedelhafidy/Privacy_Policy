@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — CardStudio | Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #0F4C81;
+      --primary-dark: #093257;
+      --accent: #107C41;
+      --accent-soft: #E8F5EE;
+      --bg: #F3F6FA;
+      --card: #FFFFFF;
+      --border: #DCE3EC;
+      --text: #1A202C;
+      --muted: #526176;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #FFFFFF;
+      padding: 44px 20px 56px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1rem;
+    }
+
+    .meta-bar {
+      max-width: 900px;
+      margin: -26px auto 24px;
+      padding: 16px 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 10px 28px rgba(15, 76, 129, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .meta-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .meta-items strong {
+      color: var(--text);
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto 48px;
+      padding: 0 16px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .policy-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 30px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .policy-card[dir="ltr"] {
+      text-align: left;
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      color: var(--primary);
+      font-size: 1.45rem;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 10px;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #2D3748;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-inline-start: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: #2D3748;
+    }
+
+    code {
+      background: #EEF3F8;
+      color: var(--primary-dark);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.88em;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .contact-box {
+      margin-top: 20px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .wa-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 9px;
+      font-size: 0.92rem;
+    }
+
+    .wa-link:hover {
+      background: #0B5E31;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding: 0 16px 32px;
+    }
+
+    @media (max-width: 640px) {
+      .policy-card {
+        padding: 20px 18px;
+      }
+      .meta-bar {
+        margin-inline: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-pill">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="3" stroke="white" stroke-width="2" />
+          <path d="M2 9H22" stroke="#16C465" stroke-width="2.5" />
+          <rect x="5" y="12" width="5" height="4" rx="1" fill="#F2B705" />
+          <circle cx="17" cy="14" r="2.2" fill="white" />
+        </svg>
+        <span>CardStudio — استوديو البطاقات الذكي</span>
+      </div>
+      <h1>سياسة الخصوصية — Privacy Policy</h1>
+      <p>التزام كامل بمعالجة البيانات محلياً على جهازك دون تتبع أو رفع بيانات إلى أي خوادم خارجية</p>
+    </div>
+  </header>
+
+  <div class="meta-bar">
+    <div class="meta-items">
+      <span><strong>آخر تحديث:</strong> 2026-12-04</span>
+      <span><strong>المطور / الناشر:</strong> <code>elhafidy</code></span>
+      <span><strong>الدعم / واتساب:</strong> <code dir="ltr">+212640001009</code></span>
+    </div>
+    <div class="lang-tabs" role="tablist" aria-label="Language filter">
+      <button type="button" class="lang-btn active" onclick="setLang('all', this)">الكل / Both</button>
+      <button type="button" class="lang-btn" onclick="setLang('ar', this)">العربية</button>
+      <button type="button" class="lang-btn" onclick="setLang('en', this)">English</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Arabic Section -->
+    <section id="section-ar" class="policy-card" lang="ar" dir="rtl">
+      <span class="section-badge">النسخة العربية</span>
+      <h2>سياسة الخصوصية لتطبيق CardStudio</h2>
+
+      <h3>1. معالجة البيانات محلياً بالكامل (Local-Only Processing)</h3>
+      <p>
+        يعمل تطبيق <strong>CardStudio</strong> بشكل محلي بالكامل على جهاز المستخدم (<code>Offline-First</code>).
+        جميع الملفات التي تقوم باستيرادها (ملفات PDF أو الصور) وجميع البيانات المستخرجة من النصوص أو رموز QR والباركود
+        تتم معالجتها وتنسيقها للطباعة محلياً على جهازك فقط.
+      </p>
+
+      <h3>2. البيانات المحفوظة على الجهاز (Local Storage)</h3>
+      <p>يحفظ التطبيق البيانات التالية محلياً فقط على جهازك لتمكين وظائف التطبيق الأساسية:</p>
+      <ul>
+        <li><strong>الإعدادات وتراخيص التفعيل:</strong> تُحفظ في مجلد البيانات المحلي للمستخدم <code>%LocalApplicationData%\CardStudio\Config\</code>.</li>
+        <li><strong>قاعدة بيانات الأرشيف والملفات المصدرة:</strong> تُحفظ في المجلد المحلي <code>%LocalApplicationData%\CardStudio\</code> أو في مسار الحفظ الذي يختاره المستخدم بنفسه داخل الإعدادات.</li>
+        <li><strong>بصمة الجهاز المحلية (Machine ID):</strong> تُقرأ قيمة المعرّف المحلي للجهاز (<code>MachineGuid</code>) محلياً بغرض التحقق من صلاحية ملف الترخيص (<code>license.xml</code>) المرتبط بالجهاز ولا تُرسل تلقائياً إلى أي خادم خارجي.</li>
+      </ul>
+
+      <h3>3. عدم جمع البيانات أو تتبع المستخدم (No Telemetry or Third-Party Sharing)</h3>
+      <ul>
+        <li><strong>لا يقوم التطبيق</strong> بجمع أي بيانات شخصية أو إرسال ملفاتك أو بطاقاتك تلقائياً عبر الإنترنت.</li>
+        <li><strong>لا يحتوي التطبيق</strong> على أي أدوات تتبع، إعلانات، أو برمجيات تحليلات سلوكية.</li>
+        <li><strong>لا يشارك التطبيق</strong> أي بيانات مع أطراف ثالثة.</li>
+      </ul>
+
+      <h3>4. التواصل الاختياري عبر واتساب (Optional User-Initiated Contact)</h3>
+      <p>
+        عند النقر اختيارياً على زر التواصل عبر واتساب في شاشة <strong>«حول التطبيق»</strong> أو <strong>«التفعيل»</strong>،
+        يفتح التطبيق رابط <code>wa.me</code> في المتصفح مع رسالة تمهيدية تتضمن معرّف الجهاز لتسهيل طلب التفعيل.
+        لا يتم إرسال أي معلومات تلقائياً إلا بموافقتك وإرسالك للرسالة يدوياً من طرفك.
+      </p>
+
+      <h3>5. أذونات التطبيق (App Permissions)</h3>
+      <ul>
+        <li><strong>الوصول المحلي للملفات والمجلدات:</strong> لقراءة ملفات PDF والصور التي يختارها المستخدم وحفظ البطاقات بصيغة PDF أو صور في مجلد الإخراج المحدد.</li>
+        <li><strong>بيئة التشغيل الكاملة (<code>runFullTrust</code>):</strong> مطلوبة لتشغيل تطبيق سطح المكتب WPF، ومعالجة ملفات PDF والباركود محلياً، والوصول للطابعات ومجلد التصدير.</li>
+      </ul>
+
+      <h3>6. حقوق المستخدم وحذف البيانات</h3>
+      <p>
+        تملك التحكم الكامل في بياناتك؛ يمكنك في أي وقت حذف جميع بياناتك المحلية وأرشيف البطاقات وإعدادات التطبيق
+        عبر حذف مجلد البيانات المحلي أو إلغاء تثبيت التطبيق من إعدادات Windows.
+      </p>
+
+      <div class="contact-box">
+        <div>
+          <strong>معلومات التواصل والدعم الفني:</strong>
+          <div>المطور: <code>elhafidy</code> — الهاتف / واتساب: <code dir="ltr">+212640001009</code></div>
+        </div>
+        <a class="wa-link" href="https://wa.me/212640001009" target="_blank" rel="noopener noreferrer">
+          التواصل عبر واتساب
+        </a>
+      </div>
+    </section>
+
+    <!-- English Section -->
+    <section id="section-en" class="policy-card" lang="en" dir="ltr">
+      <span class="section-badge">English Version</span>
+      <h2>CardStudio Privacy Policy</h2>
+
+      <h3>1. 100% Local Data Processing</h3>
+      <p>
+        <strong>CardStudio</strong> operates locally on your Windows PC (<code>Offline-First</code>).
+        All imported PDF documents, images, extracted fields, QR/barcode payloads, and exported print files
+        are processed exclusively on your device.
+      </p>
+
+      <h3>2. Local Data Storage</h3>
+      <p>CardStudio stores application data strictly on your local Windows device:</p>
+      <ul>
+        <li><strong>Settings &amp; Activation License:</strong> Stored locally in <code>%LocalApplicationData%\CardStudio\Config\</code>.</li>
+        <li><strong>Card Archive Database &amp; Exports:</strong> Stored locally in <code>%LocalApplicationData%\CardStudio\</code> or the output folder selected by the user.</li>
+        <li><strong>Local Machine Identifier:</strong> A local machine identifier (<code>MachineGuid</code>) is read solely on-device to verify offline activation licenses (<code>license.xml</code>) and is never transmitted automatically.</li>
+      </ul>
+
+      <h3>3. Zero Telemetry &amp; Zero Third-Party Sharing</h3>
+      <ul>
+        <li>CardStudio does <strong>not</strong> collect, upload, or transmit personal documents or card records to external servers.</li>
+        <li>CardStudio contains <strong>no</strong> analytics SDKs, advertising frameworks, or background telemetry.</li>
+        <li>No user data is shared with or sold to third parties.</li>
+      </ul>
+
+      <h3>4. Optional User-Initiated Support</h3>
+      <p>
+        When you voluntarily click the WhatsApp support button in the <strong>About</strong> or <strong>Activation</strong> view,
+        CardStudio opens <code>https://wa.me/212640001009</code> in your browser with a pre-filled message containing your Machine ID.
+        No data leaves your device unless you explicitly confirm and send the message yourself inside WhatsApp.
+      </p>
+
+      <h3>5. Capabilities &amp; File Access</h3>
+      <p>
+        CardStudio runs as a packaged Windows Desktop (<code>runFullTrust</code>) application strictly to perform local PDF rendering,
+        barcode/QR decoding, printing, and user-selected file import/export.
+      </p>
+
+      <h3>6. Data Deletion &amp; Contact</h3>
+      <p>
+        You retain full control of your data and may delete exported files, clear the local archive, or uninstall the application
+        at any time via Windows Settings.
+      </p>
+
+      <div class="contact-box">
+        <div>
+          <strong>Developer &amp; Privacy Contact:</strong>
+          <div>Developer: <code>elhafidy</code> — Phone / WhatsApp: <code>+212640001009</code></div>
+        </div>
+        <a class="wa-link" href="https://wa.me/212640001009" target="_blank" rel="noopener noreferrer">
+          Contact on WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 elhafidy — CardStudio Desktop Application
+  </footer>
+
+  <script>
+    function setLang(mode, btn) {
+      var ar = document.getElementById("section-ar");
+      var en = document.getElementById("section-en");
+      document.querySelectorAll(".lang-btn").forEach(function (b) {
+        b.classList.remove("active");
+      });
+      if (btn) btn.classList.add("active");
+
+      if (mode === "ar") {
+        ar.classList.remove("hidden");
+        en.classList.add("hidden");
+      } else if (mode === "en") {
+        ar.classList.add("hidden");
+        en.classList.remove("hidden");
+      } else {
+        ar.classList.remove("hidden");
+        en.classList.remove("hidden");
+      }
+    }
+  </script>
+</body>
+</html>
