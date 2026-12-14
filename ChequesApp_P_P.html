@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — ChequesApp Pro | Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #0F172A;
+      --primary-accent: #1D4ED8;
+      --gold: #D97706;
+      --accent-soft: #DBEAFE;
+      --success: #059669;
+      --success-soft: #D1FAE5;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-accent) 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 62px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1rem;
+    }
+
+    .meta-bar {
+      max-width: 920px;
+      margin: -28px auto 26px;
+      padding: 16px 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .meta-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .meta-items strong {
+      color: var(--text);
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary-accent);
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto 52px;
+      padding: 0 16px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .policy-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    .policy-card[dir="ltr"] {
+      text-align: left;
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: var(--success-soft);
+      color: var(--success);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      color: var(--primary);
+      font-size: 1.45rem;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 10px;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      color: var(--primary-accent);
+      font-size: 1.08rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-inline-start: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: #1E3A8A;
+      font-weight: 500;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.92rem;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-pill">ChequesApp Pro — v2.0.0</div>
+      <h1 id="heroTitle">سياسة الخصوصية وحماية البيانات</h1>
+      <p id="heroSub">يعمل التطبيق محلياً بالكامل على جهازك لحماية سرية بياناتك البنكية والتجارية</p>
+    </div>
+  </header>
+
+  <div class="meta-bar">
+    <div class="meta-items">
+      <div><strong>المطوّر / Publisher:</strong> elhafidy</div>
+      <div><strong>آخر تحديث / Updated:</strong> 2026-12-13</div>
+      <div><strong>المنصة / Platform:</strong> Windows 10 / 11</div>
+    </div>
+    <div class="lang-tabs" role="tablist">
+      <button type="button" class="lang-btn active" onclick="setLang('ar', this)">العربية</button>
+      <button type="button" class="lang-btn" onclick="setLang('fr', this)">Français</button>
+      <button type="button" class="lang-btn" onclick="setLang('en', this)">English</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- ARABIC -->
+    <section id="sec-ar" class="policy-card" dir="rtl">
+      <span class="section-badge">الخصوصية أولاً — معالجة محلية 100%</span>
+      <h2>سياسة الخصوصية لتطبيق ChequesApp Pro</h2>
+      <p>
+        يحترم تطبيق <strong>ChequesApp Pro</strong> خصوصيتك وسرية معاملاتك البنكية والتجارية بشكل كامل.
+        صُمم التطبيق ليعمل <strong>محلياً بالكامل (Offline)</strong> على جهازك الشخصي أو جهاز الشركة دون إرسال أي بيانات إلى خوادم خارجية.
+      </p>
+
+      <div class="highlight-box">
+        لا يقوم التطبيق بجمع أو مشاركة أو بيع أو رفع أي بيانات تتعلق بالشيكات أو الكمبيالات أو المبالغ أو المستفيدين أو أرقام الحسابات البنكية (RIB) إلى الإنترنت أو أي طرف ثالث.
+      </div>
+
+      <h3>1. البيانات المخزنة محلياً على جهازك</h3>
+      <p>يتم حفظ البيانات التالية حصرياً داخل مجلد التطبيق المحلي أو المجلد الذي تختاره بنفسك على جهازك:</p>
+      <ul>
+        <li><strong>قاعدة البيانات المحلية (<code>cheques_v2.db</code>):</strong> تضم سجل الشيكات والكمبيالات الصادرة، دليل المستفيدين والأطراف، إعدادات معايرة الطابعة، وحسابات الدخول المحلية المشفرة بتقنية التجزئة الآمنة (PBKDF2-SHA256).</li>
+        <li><strong>ملفات PDF المصدرة:</strong> تُحفظ مباشرة في المجلد الذي يحدده المستخدم على جهازه فقط.</li>
+        <li><strong>بيانات الترخيص والتجربة:</strong> يُنشأ معرّف تقني مشتق من الجهاز (<code>CA-XXXX-...</code>) محلياً لتفعيل النسخة ومنع التلاعب عبر حماية Windows DPAPI وملف الترخيص الموقّع رقمياً (<code>license.xml</code>)، ولا يُرسل هذا المعرّف تلقائياً عبر الشبكة إلا إذا اختار المستخدم نسخه ومشاركته يدوياً لطلب التفعيل.</li>
+      </ul>
+
+      <h3>2. أذونات النظام والطباعة</h3>
+      <ul>
+        <li><strong>الطابعات المحلية:</strong> يتصل التطبيق بطابعات نظام ويندوز المثبتة على جهازك فقط من أجل طباعة الشيكات والكمبيالات وشبكة الاختبار عند طلبك.</li>
+        <li><strong>الملفات والمجلدات:</strong> الوصول يقتصر على قراءة صور القوالب البنكية التي تختارها وحفظ ملفات PDF والنسخ الاحتياطية في المسار الذي تحدده.</li>
+        <li><strong>عدم وجود تتبع أو إعلانات:</strong> التطبيق خالٍ تماماً من برمجيات التتبع أو الإعلانات أو تحليلات الاستخدام الخلفية.</li>
+      </ul>
+
+      <h3>3. التحكم في بياناتك وحذفها</h3>
+      <p>لك السيطرة الكاملة على بياناتك: يمكنك تصدير نسخة احتياطية أو استعادتها أو حذف السجلات أو الأطراف من داخل التطبيق في أي وقت، كما يؤدي حذف مجلد البيانات المحلي أو إلغاء تثبيت التطبيق إلى إزالة بياناته من الجهاز.</p>
+
+      <h3>4. التواصل والدعم الفني</h3>
+      <div class="contact-grid">
+        <div class="contact-item"><span>المطوّر / Publisher</span><strong>elhafidy</strong></div>
+        <div class="contact-item"><span>الهاتف / واتساب الدعم</span><strong dir="ltr">+212 640 001 009</strong></div>
+      </div>
+    </section>
+
+    <!-- FRENCH -->
+    <section id="sec-fr" class="policy-card hidden" dir="ltr">
+      <span class="section-badge">Confidentialité — Traitement 100 % local</span>
+      <h2>Politique de confidentialité — ChequesApp Pro</h2>
+      <p>
+        <strong>ChequesApp Pro</strong> respecte pleinement la confidentialité de vos documents bancaires et commerciaux.
+        L'application fonctionne <strong>entièrement hors ligne (Offline)</strong> sur votre ordinateur Windows, sans aucune collecte de données ni transmission vers des serveurs distants.
+      </p>
+
+      <div class="highlight-box">
+        Aucune donnée saisie (chèques, lettres de change, montants, bénéficiaires, adresses, RIB ou domiciliations) n'est collectée, partagée, vendue ou envoyée sur Internet.
+      </div>
+
+      <h3>1. Données stockées exclusivement en local</h3>
+      <ul>
+        <li><strong>Base SQLite locale (<code>cheques_v2.db</code>) :</strong> historique des documents imprimés, répertoire des tiers, calibrages d'imprimante et comptes locaux dont les mots de passe sont hachés avec PBKDF2-SHA256.</li>
+        <li><strong>Documents PDF exportés :</strong> générés et enregistrés uniquement dans le dossier choisi par l'utilisateur.</li>
+        <li><strong>Licence hors ligne :</strong> un identifiant matériel haché (<code>CA-XXXX-...</code>) et une protection locale Windows DPAPI gèrent la période d'essai (5 utilisations) et l'activation signée numériquement (ECDSA P-256). Aucune donnée n'est envoyée automatiquement par réseau.</li>
+      </ul>
+
+      <h3>2. Accès au système</h3>
+      <ul>
+        <li><strong>Imprimantes Windows :</strong> accès limité aux imprimantes installées sur votre poste lors de l'impression de chèques, d'effets ou de grilles d'alignement.</li>
+        <li><strong>Zéro télémétrie ni publicité :</strong> aucune bibliothèque de suivi, de statistiques cachées ou de publicité n'est intégrée.</li>
+      </ul>
+
+      <h3>3. Contrôle et suppression</h3>
+      <p>Vous pouvez sauvegarder, restaurer ou supprimer vos documents et tiers à tout moment depuis l'application ou en supprimant le répertoire local de l'application.</p>
+
+      <h3>4. Contact & Support</h3>
+      <div class="contact-grid">
+        <div class="contact-item"><span>Éditeur / Publisher</span><strong>elhafidy</strong></div>
+        <div class="contact-item"><span>Téléphone / WhatsApp</span><strong>+212 640 001 009</strong></div>
+      </div>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="sec-en" class="policy-card hidden" dir="ltr">
+      <span class="section-badge">Privacy First — 100% Local Offline Processing</span>
+      <h2>Privacy Policy — ChequesApp Pro</h2>
+      <p>
+        <strong>ChequesApp Pro</strong> is designed with strict privacy by default. All banking cheque and bill of exchange editing, rendering, PDF generation, and printing run <strong>100% offline</strong> on your Windows PC.
+      </p>
+
+      <div class="highlight-box">
+        ChequesApp Pro does not collect, track, transmit, sell, or share any user documents, beneficiary information, RIB/account numbers, or usage telemetry with external servers or third parties.
+      </div>
+
+      <h3>1. Data Stored Locally on Your Device</h3>
+      <ul>
+        <li><strong>Local SQLite Database (<code>cheques_v2.db</code>):</strong> stores your issued documents history, beneficiaries directory, printer calibration offsets, and local operator credentials hashed with PBKDF2-SHA256.</li>
+        <li><strong>PDF Exports & Backups:</strong> written strictly to the folders chosen by you.</li>
+        <li><strong>Offline Licensing State:</strong> derives a one-way SHA-256 machine identifier (<code>CA-XXXX-...</code>) and uses Windows DPAPI + ECDSA P-256 signed licenses locally to enforce the 5-use trial and offline activation without any automatic network requests.</li>
+      </ul>
+
+      <h3>2. Device Permissions & Hardware Access</h3>
+      <ul>
+        <li><strong>Windows Print Subsystem:</strong> used solely to print formatted cheques, bills of exchange, and alignment test grids to user-selected local printers.</li>
+        <li><strong>No Ads or Telemetry:</strong> zero analytics SDKs, zero tracking cookies, and zero background network transmissions.</li>
+      </ul>
+
+      <h3>3. Contact & Developer Information</h3>
+      <div class="contact-grid">
+        <div class="contact-item"><span>Developer / Publisher</span><strong>elhafidy</strong></div>
+        <div class="contact-item"><span>Phone / WhatsApp Support</span><strong>+212 640 001 009</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 elhafidy — ChequesApp Pro. All rights reserved.
+  </footer>
+
+  <script>
+    function setLang(lang, btn) {
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('sec-ar').classList.toggle('hidden', lang !== 'ar');
+      document.getElementById('sec-fr').classList.toggle('hidden', lang !== 'fr');
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+
+      const html = document.documentElement;
+      const title = document.getElementById('heroTitle');
+      const sub = document.getElementById('heroSub');
+      if (lang === 'ar') {
+        html.lang = 'ar';
+        html.dir = 'rtl';
+        title.textContent = 'سياسة الخصوصية وحماية البيانات';
+        sub.textContent = 'يعمل التطبيق محلياً بالكامل على جهازك لحماية سرية بياناتك البنكية والتجارية';
+      } else if (lang === 'fr') {
+        html.lang = 'fr';
+        html.dir = 'ltr';
+        title.textContent = 'Politique de confidentialité et protection des données';
+        sub.textContent = 'Traitement 100 % hors ligne sur votre poste pour protéger la confidentialité de vos documents';
+      } else {
+        html.lang = 'en';
+        html.dir = 'ltr';
+        title.textContent = 'Privacy Policy & Data Protection';
+        sub.textContent = '100% offline local Windows execution to keep your banking and business documents private';
+      }
+    }
+  </script>
+</body>
+</html>
