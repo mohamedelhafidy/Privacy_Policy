@@ -151,10 +151,10 @@
     <!-- ARABIC -->
     <section id="ar" class="card rtl">
       <h2>سياسة الخصوصية — DocManager</h2>
-      <p class="meta">تاريخ السريان: 16 ديسمبر 2026</p>
+      <p class="meta">تاريخ التحديث: 18 ديسمبر 2026</p>
       <p>
         يحترم تطبيق <strong>DocManager</strong> خصوصيتك بالكامل. يعمل التطبيق بشكل محلي كامل دون اتصال بالإنترنت
-        (Offline)،
+        (Offline) في كافة عملياته التجارية،
         ولا يجمع أو يرسل أو يشارك أي بيانات شخصية أو تجارية مع أي خادم خارجي أو طرف ثالث.
       </p>
 
@@ -162,18 +162,19 @@
       <p>يتم حفظ جميع البيانات التي تدخلها طواعية على جهازك الشخصي فقط داخل مجلد بيانات المستخدم المحلي:</p>
       <ul>
         <li><code>%LOCALAPPDATA%\DocuManager\Data\DocuManager.db</code> (قاعدة بيانات SQLite محلية للوثائق والمنتجات
-          وجهات الاتصال وإعدادات الشركة).</li>
+          وجهات الاتصال وإعدادات الشركة وحسابات الدخول المحلية المشفرة).</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Backups\</code> (النسخ الاحتياطية التي تنشئها أو تفعّلها).</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Documents\</code> (ملفات PDF المصدرة حسب طلبك).</li>
+        <li><code>%LOCALAPPDATA%\DocuManager\Settings\</code> (ملفات حالة الترخيص والتجربة الموقّعة محلياً).</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Logs\</code> (سجلات أخطاء التشغيل المحلية للتشخيص التقني فقط، بدون إرسال
           تلقائي).</li>
       </ul>
 
-      <h3>2. عدم جمع البيانات أو التتبع</h3>
+      <h3>2. عدم جمع البيانات أو التتبع وتحديثات المتجر</h3>
       <ul>
         <li>لا يتضمن التطبيق أي إعلانات أو أدوات تتبع أو تحليلات سلوكية.</li>
-        <li>لا يتطلب التطبيق إنشاء حساب أو اتصالاً بالإنترنت لتشغيل أي وظيفة.</li>
-        <li>لا يقوم المطور بالوصول إلى بياناتك أو نسخها عن بُعد.</li>
+        <li>لا يتطلب التطبيق اتصالاً بالإنترنت لتشغيل أي وظيفة تجارية أو لتفعيل الرخصة غير المتصلة.</li>
+        <li>عند ضغط المستخدم اختيارياً على زر «التحديثات»، يتواصل التطبيق فقط مع خدمة <code>Microsoft Store</code> الرسمية (<code>StoreContext</code>) للتحقق من توفر إصدار جديد ولا يقوم بالتنزيل أو التثبيت إلا بعد موافقة المستخدم الصريحة.</li>
       </ul>
 
       <h3>3. أذونات النظام</h3>
@@ -195,30 +196,32 @@
     <!-- FRENCH -->
     <section id="fr" class="card">
       <h2>Politique de confidentialité — DocManager</h2>
-      <p class="meta">Date d'entrée en vigueur : 16 décembre 2026</p>
+      <p class="meta">Mise à jour : 18 décembre 2026</p>
       <p>
-        <strong>DocManager</strong> est une application Windows fonctionnant 100 % hors ligne. Nous respectons
+        <strong>DocManager</strong> est une application Windows fonctionnant hors ligne pour l'ensemble de sa gestion commerciale. Nous respectons
         strictement votre confidentialité :
         aucune donnée personnelle, commerciale ou documentaire n'est collectée, transmise, vendue ou partagée avec des
         serveurs externes ou des tiers.
       </p>
 
       <h3>1. Stockage local des données</h3>
-      <p>Toutes les données saisies (produits, clients, fournisseurs, documents commerciaux, paramètres société et
+      <p>Toutes les données saisies (produits, clients, fournisseurs, documents commerciaux, paramètres société, comptes locaux chiffrés et
         modèles) restent exclusivement sur votre appareil, dans :</p>
       <ul>
         <li><code>%LOCALAPPDATA%\DocuManager\Data\DocuManager.db</code> — base SQLite locale.</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Backups\</code> — sauvegardes locales créées par l'utilisateur ou
           planifiées localement.</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Documents\</code> — documents PDF exportés à votre demande.</li>
+        <li><code>%LOCALAPPDATA%\DocuManager\Settings\</code> — état local chiffré de licence et d'essai.</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Logs\</code> — journaux techniques locaux conservés uniquement sur votre
           ordinateur.</li>
       </ul>
 
-      <h3>2. Aucune télémétrie ni publicité</h3>
+      <h3>2. Aucune télémétrie, aucune publicité et mises à jour Store</h3>
       <ul>
-        <li>Aucune télémétrie, aucun pistage publicitaire, aucune connexion réseau requise.</li>
+        <li>Aucune télémétrie, aucun pistage publicitaire, aucune connexion réseau requise pour travailler ou activer une licence hors ligne.</li>
         <li>Aucun compte cloud n'est requis pour utiliser l'application.</li>
+        <li>Uniquement lorsque l'utilisateur clique volontairement sur « Mises à jour », l'application interroge l'API officielle <code>Microsoft Store</code> (<code>StoreContext</code>) et demande votre consentement explicite avant tout téléchargement ou installation.</li>
       </ul>
 
       <h3>3. Autorisations Windows</h3>
@@ -241,9 +244,9 @@
     <!-- ENGLISH -->
     <section id="en" class="card">
       <h2>Privacy Policy — DocManager</h2>
-      <p class="meta">Effective Date: December 16, 2026</p>
+      <p class="meta">Updated: December 18, 2026</p>
       <p>
-        <strong>DocManager</strong> is a fully offline Windows desktop application. We respect your privacy: DocManager
+        <strong>DocManager</strong> is an offline-first Windows desktop application. We respect your privacy: DocManager
         does not collect,
         transmit, track, or share any personal, financial, or commercial data with any external servers or third
         parties.
@@ -252,16 +255,18 @@
       <h3>1. Local Data Storage</h3>
       <p>All application data entered by you is stored exclusively on your local Windows device inside:</p>
       <ul>
-        <li><code>%LOCALAPPDATA%\DocuManager\Data\DocuManager.db</code> (local SQLite database).</li>
+        <li><code>%LOCALAPPDATA%\DocuManager\Data\DocuManager.db</code> (local SQLite database including salted PBKDF2 local access credentials).</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Backups\</code> (user-initiated and local automatic database backups).</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Documents\</code> (user-exported PDF files).</li>
+        <li><code>%LOCALAPPDATA%\DocuManager\Settings\</code> (locally protected DPAPI / ECDSA trial &amp; license state).</li>
         <li><code>%LOCALAPPDATA%\DocuManager\Logs\</code> (local diagnostic logs stored only on your device).</li>
       </ul>
 
-      <h3>2. Zero Telemetry, Zero Cloud, Zero Ads</h3>
+      <h3>2. Zero Telemetry, Zero Cloud, Zero Ads &amp; Store Updates</h3>
       <ul>
-        <li>No analytics, no telemetry, no advertising SDKs, and no mandatory internet connection.</li>
-        <li>No user accounts or remote authentication required.</li>
+        <li>No analytics, no telemetry, no advertising SDKs, and no mandatory internet connection for commercial work or offline license activation.</li>
+        <li>No cloud account or remote authentication required.</li>
+        <li>Only when the user explicitly clicks "Check for Updates", the app queries the official Microsoft Store <code>StoreContext</code> API and requests explicit user confirmation before downloading or installing updates.</li>
       </ul>
 
       <h3>3. Windows Capabilities</h3>
